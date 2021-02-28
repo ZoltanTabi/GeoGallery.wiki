@@ -21,15 +21,15 @@
 
 ### Felhasználói esetdiagram
 ### Felhasználói történetek
-## Implementációs terv
-#### Hatékonyság
-#### Megbízhatóság
-#### Biztonság
-#### Hordozhatóság
-#### Felhasználhatóság
-#### Fejlesztés
-#### Környezet
-#### Működés
+### Implementációs terv
+##### Hatékonyság
+##### Megbízhatóság
+##### Biztonság
+##### Hordozhatóság
+##### Felhasználhatóság
+##### Fejlesztés
+##### Környezet
+##### Működés
 
 ### Kopmonenes diagram
 ### Osztály diagram
