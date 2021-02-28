@@ -19,13 +19,19 @@
 A felület három fő oldalra bontható.
 
 #### Galéria
-![Galéria](https://drive.google.com/uc?export=view&id=1go6ff4wTJfQO0ntdgHIzjmU0BltZ4vHJ)
+
+
+<a href="https://drive.google.com/uc?export=view&id=1go6ff4wTJfQO0ntdgHIzjmU0BltZ4vHJ"><img src="https://drive.google.com/uc?export=view&id=1go6ff4wTJfQO0ntdgHIzjmU0BltZ4vHJ" style="width: 650px; max-width: 100%; height: auto"/>
 
 #### Térkép
-![Térkép](https://drive.google.com/uc?export=view&id=1fZ2smUuOdGEwm6-WVaKuZIMSUMAX8LfY)
+
+
+<a href="https://drive.google.com/uc?export=view&id=1fZ2smUuOdGEwm6-WVaKuZIMSUMAX8LfY"><img src="https://drive.google.com/uc?export=view&id=1fZ2smUuOdGEwm6-WVaKuZIMSUMAX8LfY" style="width: 650px; max-width: 100%; height: auto" />
 
 #### Kamera
-![Térkép](https://drive.google.com/uc?export=view&id=1ylZ6sGsGEXznz_D6jH_6ZIoowSzAodpr)
+
+
+<a href="https://drive.google.com/uc?export=view&id=1ylZ6sGsGEXznz_D6jH_6ZIoowSzAodpr"><img src="https://drive.google.com/uc?export=view&id=1ylZ6sGsGEXznz_D6jH_6ZIoowSzAodpr" style="width: 650px; max-width: 100%; height: auto" />
 
 ### Alkalmazás használata
 
