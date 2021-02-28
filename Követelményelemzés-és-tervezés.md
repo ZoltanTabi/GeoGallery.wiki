@@ -19,7 +19,7 @@
 A felület három fő oldalra bontható.
 
 #### Galéria
-![Galéria](https://drive.google.com/file/d/1go6ff4wTJfQO0ntdgHIzjmU0BltZ4vHJ/view?usp=sharing)
+![Galéria](https://drive.google.com/uc?export=view&id=1go6ff4wTJfQO0ntdgHIzjmU0BltZ4vHJ)
 
 ### Alkalmazás használata
 
