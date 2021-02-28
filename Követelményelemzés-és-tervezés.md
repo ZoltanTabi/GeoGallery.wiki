@@ -21,8 +21,6 @@ A felület három fő oldalra bontható.
 #### Galéria
 ![Galéria](https://drive.google.com/uc?export=view&id=1go6ff4wTJfQO0ntdgHIzjmU0BltZ4vHJ)
 
-<a href="https://drive.google.com/uc?export=view&id=1go6ff4wTJfQO0ntdgHIzjmU0BltZ4vHJ"><img src="https://drive.google.com/uc?export=view&id=1go6ff4wTJfQO0ntdgHIzjmU0BltZ4vHJ" style="width: 650px; max-width: 100%; height: auto" title="Click to enlarge picture" />
-
 ### Alkalmazás használata
 
 ## Fejlesztői követelmények
