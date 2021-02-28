@@ -21,7 +21,7 @@
 
 ### Felhasználói esetdiagram
 ### Felhasználói történetek
-
+## Implementációs terv
 #### Hatékonyság
 #### Megbízhatóság
 #### Biztonság
@@ -30,7 +30,6 @@
 #### Fejlesztés
 #### Környezet
 #### Működés
-#### Fejlesztés
 
 ### Kopmonenes diagram
 ### Osztály diagram
