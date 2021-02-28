@@ -1,1 +1,36 @@
-.
+# GeoGallery Követelményleírás
+
+## Megvalósíthatósági elemzés
+
+* Humán erőforrások: kettő tervező/fejlesztő (~60 óra), tesztelés (~20 óra)
+* Hardver erőforrások: fejlesztők személyi számítőgépei
+* Szoftver erőforrások: fejlesztői környezet: Visual Studio Code, verziókövető: GitHub
+* Üzemeltetés: nincs üzemeltetői feladat
+* Karbantartás: esetleges funkcionális hibák javítása
+* Megvalósítás időtartama körülbelül 80 óra
+
+## Az alkalmazás célja
+
+## Felhasználói követelmények
+
+### Rendszerkövetelmények
+### Felületi terv
+### Alkalmazás használata
+
+## Fejlesztői követelmények
+
+#### Hatékonyság
+#### Megbízhatóság
+#### Biztonság
+#### Hordozhatóság
+#### Felhasználhatóság
+#### Fejlesztés
+#### Környezet
+#### Működés
+#### Fejlesztés
+
+### Felhasználói történetek
+### Felhasználói esetdiagram
+### Kopmonenes diagram
+### Osztály diagram
+
