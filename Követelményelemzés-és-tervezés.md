@@ -19,6 +19,9 @@
 
 ## Fejlesztői követelmények
 
+### Felhasználói esetdiagram
+### Felhasználói történetek
+
 #### Hatékonyság
 #### Megbízhatóság
 #### Biztonság
@@ -29,8 +32,6 @@
 #### Működés
 #### Fejlesztés
 
-### Felhasználói történetek
-### Felhasználói esetdiagram
 ### Kopmonenes diagram
 ### Osztály diagram
 
