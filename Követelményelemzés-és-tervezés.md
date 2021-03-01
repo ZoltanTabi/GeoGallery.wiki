@@ -32,6 +32,8 @@ A felület három fő oldalra bontható.
 ## Fejlesztői követelmények
 
 ### Felhasználói esetdiagram
+![Felhasználói esetdiagram](https://drive.google.com/uc?export=view&id=1rArj4YHfH8y8IeUmYCffyegdKEC-5xTd)
+
 ### Felhasználói történetek
 ### Implementációs terv
 ##### Hatékonyság
