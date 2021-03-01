@@ -114,7 +114,7 @@ A felület három fő oldalra bontható.
         <tr>
             <th rowspan="3">1</th>
             <th>GIVEN</th>
-            <td>Listanézetben van, és meg van adva a hozzáférés a telefon kamerájához.</td>
+            <td>Listanézetben van, és meg van adva a hozzáférés a telefon kamerájához és helymeghatározáshoz.</td>
         </tr>
         <tr>
             <th>WHEN</th>
@@ -137,6 +137,101 @@ A felület három fő oldalra bontható.
             <th>THEN</th>
             <td>Az elkészített kép hozzáadódik a listához.</td>
         </tr>
+        <tr>
+            <th colspan="2">I WANT TO</th>
+            <th>Szűrni a listázott képeket kategória/címke/helyszín szerint.</th>
+        </tr>
+        <tr>
+            <th rowspan="3">1</th>
+            <th>GIVEN</th>
+            <td>Listanézetben van.</td>
+        </tr>
+        <tr>
+            <th>WHEN</th>
+            <td>Rákoppint a keresés mezőre.</td>
+        </tr>
+        <tr>
+            <th>THEN</th>
+            <td>Megjelennek a lehetséges szűrési feltételek.</td>
+        </tr>
+        <tr>
+            <th rowspan="3">2</th>
+            <th>GIVEN</th>
+            <td>Listanézetben van, megjelentek a lehetséges szűrési feltételek.</td>
+        </tr>
+        <tr>
+            <th>WHEN</th>
+            <td>Rákoppint a tetszőleges szűrési feltételekre.</td>
+        </tr>
+        <tr>
+            <th>THEN</th>
+            <td>A listában csak a szűrési feltételeknek megfelelő képek jelennek meg.</td>
+        </tr>
+        <tr>
+            <th colspan="2">I WANT TO</th>
+            <th>Címkét hozzáadni.</th>
+        </tr>
+        <tr>
+            <th rowspan="3">1</th>
+            <th>GIVEN</th>
+            <td>Listanézetben van.</td>
+        </tr>
+        <tr>
+            <th>WHEN</th>
+            <td>Rákoppint a keresés mezőre.</td>
+        </tr>
+        <tr>
+            <th>THEN</th>
+            <td>Megjelennek a lehetséges szűrési feltételek.</td>
+        </tr>
+        <tr>
+            <th rowspan="3">2</th>
+            <th>GIVEN</th>
+            <td>Listanézetben van, megjelentek a lehetséges szűrési feltételek.</td>
+        </tr>
+        <tr>
+            <th>WHEN</th>
+            <td>Rákoppint a címke hozzáadása gombra.</td>
+        </tr>
+        <tr>
+            <th>THEN</th>
+            <td>A név megadása után a címke megjelenik a szűrési feltételek között.</td>
+        </tr>
+        <tr>
+            <th colspan="2">I WANT TO</th>
+            <th>Listanézetre váltani.</th>
+        </tr>
+        <tr>
+            <th rowspan="3"></th>
+            <th>GIVEN</th>
+            <td>Térképnézetben van.</td>
+        </tr>
+        <tr>
+            <th>WHEN</th>
+            <td>Rákoppint a listanézet gombra.</td>
+        </tr>
+        <tr>
+            <th>THEN</th>
+            <td>Megjelenik a listanézet.</td>
+        </tr>
+        <tr>
+            <th colspan="2">I WANT TO</th>
+            <th>Térképnézetre váltani.</th>
+        </tr>
+        <tr>
+            <th rowspan="3"></th>
+            <th>GIVEN</th>
+            <td>Listanézetben van.</td>
+        </tr>
+        <tr>
+            <th>WHEN</th>
+            <td>Rákoppint a térképnézet gombra.</td>
+        </tr>
+        <tr>
+            <th>THEN</th>
+            <td>Megjelenik a térképnézet.</td>
+        </tr>
+        
 </table>
 
 
