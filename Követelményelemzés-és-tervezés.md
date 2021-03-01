@@ -18,7 +18,7 @@ A cél egy olyan android alkalmazás készítése, amely segítségével lehető
 * A lista nézetben legyen lehetőség a képek kategória, dátum, valamint címke szerinti szűrésére.
 * Legyen lehetőség a térképen kiválasztani képekek koppintással, kör valamint téglalap szerinti kijelöléssel. Ezek a lista nézetben egy kitűntetett címkével, szűrt listaként jelenjenek meg ezután a lista nézetben.
 * Egy képet legyen lehetőség megnyitni, megnyitás után törölni az alkalmazás tárhelyéről, címkét hozzárendelni vagy eltávolítani.
-* A térkép nézetben húzás segítségével legyen lehetőség a zoomolásra, és a térkép méreteitől függően az egymáshoz közel álló képek kerüljenek egy pozíciót jelölő pin alá. Ebben az esetben meg kell jeleníteni az egy pozíció alá eső képek számát a pin-en.
+* A térkép nézetben húzás segítségével legyen lehetőség a zoomolásra és a mozgatásra, és a térkép méreteitől függően az egymáshoz közel álló képek kerüljenek egy pozíciót jelölő pin alá. Ebben az esetben meg kell jeleníteni az egy pozíció alá eső képek számát a pin-en.
 
 ## Felhasználói követelmények
 
