@@ -44,12 +44,14 @@ A galériában van lehetősgünk a képek között böngészni, ezekre különb�
 #### Térkép
 <a href="https://drive.google.com/uc?export=view&id=1fZ2smUuOdGEwm6-WVaKuZIMSUMAX8LfY">
 <img src="https://drive.google.com/uc?export=view&id=1fZ2smUuOdGEwm6-WVaKuZIMSUMAX8LfY" style="width: 650px; max-width: 100%; height: auto"/>
+</a>
 
 A térképen láthatjuk a képeket pozíciójuk szerint.
 
 #### Kamera
 <a href="https://drive.google.com/uc?export=view&id=1ylZ6sGsGEXznz_D6jH_6ZIoowSzAodpr">
 <img src="https://drive.google.com/uc?export=view&id=1ylZ6sGsGEXznz_D6jH_6ZIoowSzAodpr" style="width: 650px; max-width: 100%; height: auto"/>
+</a>
 
 A kamera oldalon lehetőségünk van új fénykép készítésére.
 
@@ -69,6 +71,7 @@ Bármely nézetből elérhető a jobb alsó sarokban található kamera gomb, am
 ### Felhasználói esetdiagram
 <a href="https://drive.google.com/uc?export=view&id=1rArj4YHfH8y8IeUmYCffyegdKEC-5xTd">
 <img src="https://drive.google.com/uc?export=view&id=1rArj4YHfH8y8IeUmYCffyegdKEC-5xTd" style="width: 650px; max-width: 100%; height: auto"/>
+</a>
 
 ### Felhasználói történetek
 
@@ -373,10 +376,13 @@ A program az esetleges hibák kijavításán kívül nem igényel más karbantar
 ### Komponens diagram
 <a href="https://drive.google.com/uc?export=view&id=1iw8HCudw5NkKj0y9D3-OGyFd0HHHKyiy">
 <img src="https://drive.google.com/uc?export=view&id=1iw8HCudw5NkKj0y9D3-OGyFd0HHHKyiy" style="width: 650px; max-width: 100%; height: auto"/>
+</a>
 
 ### Osztály diagram
 <a href="https://drive.google.com/uc?export=view&id=1k6salri8XacWpVmE6rth_mF72HSLJc6j">
 <img src="https://drive.google.com/uc?export=view&id=1k6salri8XacWpVmE6rth_mF72HSLJc6j" style="width: 650px; max-width: 100%; height: auto"/>
+</a>
 
 <a href="https://drive.google.com/uc?export=view&id=11SYss9fnh1Ovcx0Douxw8XS0fOK_HmCX">
 <img src="https://drive.google.com/uc?export=view&id=11SYss9fnh1Ovcx0Douxw8XS0fOK_HmCX" style="width: 650px; max-width: 100%; height: auto"/>
+</a>
