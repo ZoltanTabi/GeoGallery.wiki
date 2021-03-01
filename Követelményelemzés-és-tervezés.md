@@ -38,7 +38,9 @@ A felület három fő oldalra bontható.
 ![Galéria](https://drive.google.com/uc?export=view&id=1go6ff4wTJfQO0ntdgHIzjmU0BltZ4vHJ)
 
 #### Térkép
-[[images/map.png]]
+[[Images/Map.png]]
+
+
 
 
 #### Kamera
