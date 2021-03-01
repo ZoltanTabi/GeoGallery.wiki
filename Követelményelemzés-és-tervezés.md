@@ -39,7 +39,7 @@ A felület három fő oldalra bontható.
 <img src="https://drive.google.com/uc?export=view&id=1go6ff4wTJfQO0ntdgHIzjmU0BltZ4vHJ" style="width: 650px; max-width: 100%; height: auto"/>
 </a>
 
-A galériában van lehetősgünk a képek között böngészni, ezekre különböző szűrési feltételeket alklmazni. A képeket megnyithatjuk, ahol törölhetjük az alkalmazásból, szerkeszthetjük a címkéit, valamint megtekinthetjük az információkat a képről. Ezenkívül lehetőségünk van új címke létrehozására is.
+A galériában van lehetőségünk a képek között böngészni, ezekre különböző szűrési feltételeket alklmazni. A képeket megnyithatjuk, ahol törölhetjük az alkalmazásból, szerkeszthetjük a címkéit, valamint megtekinthetjük az információkat a képről. Ezenkívül lehetőségünk van új címke létrehozására is.
 
 #### Térkép
 <a href="https://drive.google.com/uc?export=view&id=1fZ2smUuOdGEwm6-WVaKuZIMSUMAX8LfY">
