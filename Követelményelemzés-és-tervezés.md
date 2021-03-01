@@ -214,6 +214,19 @@ A felület három fő oldalra bontható.
             <th>THEN</th>
             <td>Megjelenik a listanézet.</td>
         </tr>
+         <tr>
+            <th rowspan="3"></th>
+            <th>GIVEN</th>
+            <td>Térképnézetben van.</td>
+        </tr>
+        <tr>
+            <th>WHEN</th>
+            <td>Rákoppint a térképen szereplő olyan pozícióra, amely több képet tartalmaz.</td>
+        </tr>
+        <tr>
+            <th>THEN</th>
+            <td>Megjelenik a listanézet a pozíción található képek listájával.</td>
+        </tr>
         <tr>
             <th colspan="2">I WANT TO</th>
             <th>Térképnézetre váltani.</th>
@@ -231,7 +244,67 @@ A felület három fő oldalra bontható.
             <th>THEN</th>
             <td>Megjelenik a térképnézet.</td>
         </tr>
-        
+        <tr>
+            <th colspan="2">I WANT TO</th>
+            <th>Térképen navigálni.</th>
+        </tr>
+        <tr>
+            <th rowspan="3">1</th>
+            <th>GIVEN</th>
+            <td>Térképnézetben van.</td>
+        </tr>
+        <tr>
+            <th>WHEN</th>
+            <td>Zoomolás gesztúrát alkalmaz.</td>
+        </tr>
+        <tr>
+            <th>THEN</th>
+            <td>A térkép a gesztúrának megfelelően nagyít/kicsinyít.</td>
+        </tr>
+        <tr>
+            <th rowspan="3">2</th>
+            <th>GIVEN</th>
+            <td>Térképnézetben van.</td>
+        </tr>
+        <tr>
+            <th>WHEN</th>
+            <td>Mozgatás gesztúrát alkalmaz.</td>
+        </tr>
+        <tr>
+            <th>THEN</th>
+            <td>A térkép a húzás irányának megfelelően elmozdul.</td>
+        </tr>
+
+        <tr>
+            <th colspan="2">I WANT TO</th>
+            <th>Képet megnyitni.</th>
+        </tr>
+        <tr>
+            <th rowspan="3">1</th>
+            <th>GIVEN</th>
+            <td>Listanézetben van.</td>
+        </tr>
+        <tr>
+            <th>WHEN</th>
+            <td>Rákoppint egy tetszőleges képre.</td>
+        </tr>
+        <tr>
+            <th>THEN</th>
+            <td>A kép megjelenik a képernyőn.</td>
+        </tr>
+        <tr>
+            <th rowspan="3">2</th>
+            <th>GIVEN</th>
+            <td>Térképnézetben van.</td>
+        </tr>
+        <tr>
+            <th>WHEN</th>
+            <td>Rákoppint egy olyan pozícióra, amely csak egy képre hivatkozik.</td>
+        </tr>
+        <tr>
+            <th>THEN</th>
+            <td>A kép megjelenik a képernyőn.</td>
+        </tr>
 </table>
 
 
