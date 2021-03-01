@@ -391,3 +391,11 @@ A react-native-maps egy olyan komponens, ami a Google map api felhasználásáva
 <a href="https://drive.google.com/uc?export=view&id=11SYss9fnh1Ovcx0Douxw8XS0fOK_HmCX">
 <img src="https://drive.google.com/uc?export=view&id=11SYss9fnh1Ovcx0Douxw8XS0fOK_HmCX" style="width: 650px; max-width: 100%; height: auto"/>
 </a>
+
+Az App osztály, az applikáció főosztálya, ahol megvalósításra kerül a navigációra alkalmas alsó sáv.\
+A Gallery osztályban kerülnek listázásra a képek.\
+A Map osztályban jelenik meg a térkép a rajta szereplő képekkel.\
+A Camera osztályban van lehetőség kép készítésére.\
+Az EditLabel osztállyal szerkeszthetünk vagy létre hozhatunk új címkét.\
+A PhotoView osztályban tekinthetjük meg nagyban a képet. Törölhetjük, címkéit módosíthatjuk, valamint az információit tekinthetjük meg.\
+A Storage osztálnyak nincsen vizuális megjelenítése. Itt kerülnek tárolásra a képek, valamint címkék.
