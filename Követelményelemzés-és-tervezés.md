@@ -227,6 +227,19 @@ A felület három fő oldalra bontható.
             <th>THEN</th>
             <td>Megjelenik a listanézet a pozíción található képek listájával.</td>
         </tr>
+         <tr>
+            <th rowspan="3"></th>
+            <th>GIVEN</th>
+            <td>Térképnézetben van.</td>
+        </tr>
+        <tr>
+            <th>WHEN</th>
+            <td>Rákoppint a kijelölés gombra, és kiválasztja a kijelölés módját.</td>
+        </tr>
+        <tr>
+            <th>THEN</th>
+            <td>A kijelölés után megjelenik a listanézet a kijelölt képek listájával.</td>
+        </tr>
         <tr>
             <th colspan="2">I WANT TO</th>
             <th>Térképnézetre váltani.</th>
@@ -274,7 +287,6 @@ A felület három fő oldalra bontható.
             <th>THEN</th>
             <td>A térkép a húzás irányának megfelelően elmozdul.</td>
         </tr>
-
         <tr>
             <th colspan="2">I WANT TO</th>
             <th>Képet megnyitni.</th>
