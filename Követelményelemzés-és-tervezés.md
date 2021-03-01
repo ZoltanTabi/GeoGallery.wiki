@@ -378,6 +378,11 @@ A program az esetleges hibák kijavításán kívül nem igényel más karbantar
 <img src="https://drive.google.com/uc?export=view&id=1iw8HCudw5NkKj0y9D3-OGyFd0HHHKyiy" style="width: 650px; max-width: 100%; height: auto"/>
 </a>
 
+Az alkalmazásunk egy fő komponensből fog állni, amely felhasznál különböző komponenseket.\
+A galéria és a kamera a használt fizikai eszköz által szolgáltatott komponensek, melyek lehetőséget nyújtanak kép feltöltésére, valamint új kép készítésére.\
+Az AsyncStorage és az ImageStorage a react native keretrendszer által szolgáltaott komponensek, melyek lehetőséget nyújtanak adatok Json formátumban való tárolására, valamint képek tárolására.\
+A react-native-maps egy olyan komponens, ami a Google map api felhasználásával szolgáltat az alkalmazás számára egy interface-t, mellyel lehetőség van térkép megjelenítésére, valamint azon képeink, illetve pin-ek elhelyezésére.
+
 ### Osztály diagram
 <a href="https://drive.google.com/uc?export=view&id=1k6salri8XacWpVmE6rth_mF72HSLJc6j">
 <img src="https://drive.google.com/uc?export=view&id=1k6salri8XacWpVmE6rth_mF72HSLJc6j" style="width: 650px; max-width: 100%; height: auto"/>
