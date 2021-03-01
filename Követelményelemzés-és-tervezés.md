@@ -35,13 +35,16 @@ Az alkalmazáshoz szükség van egy mobiltelefonra, amely rendelkezik:
 A felület három fő oldalra bontható.
 
 #### Galéria
-![Galéria](https://drive.google.com/uc?export=view&id=1go6ff4wTJfQO0ntdgHIzjmU0BltZ4vHJ)
+<a href="https://drive.google.com/uc?export=view&id=1go6ff4wTJfQO0ntdgHIzjmU0BltZ4vHJ">
+<img src="https://drive.google.com/uc?export=view&id=1go6ff4wTJfQO0ntdgHIzjmU0BltZ4vHJ" style="width: 650px; max-width: 100%; height: auto"/>
 
 #### Térkép
-[[https://github.com/ZoltanTabi/GeoGallery/tree/master/Images/Map.png]]
+<a href="https://drive.google.com/uc?export=view&id=1fZ2smUuOdGEwm6-WVaKuZIMSUMAX8LfY">
+<img src="https://drive.google.com/uc?export=view&id=1fZ2smUuOdGEwm6-WVaKuZIMSUMAX8LfY" style="width: 650px; max-width: 100%; height: auto"/>
 
 #### Kamera
-![Térkép](https://drive.google.com/uc?export=view&id=1ylZ6sGsGEXznz_D6jH_6ZIoowSzAodpr)
+<a href="https://drive.google.com/uc?export=view&id=1ylZ6sGsGEXznz_D6jH_6ZIoowSzAodpr">
+<img src="https://drive.google.com/uc?export=view&id=1ylZ6sGsGEXznz_D6jH_6ZIoowSzAodpr" style="width: 650px; max-width: 100%; height: auto"/>
 
 ### Alkalmazás használata
 
@@ -57,7 +60,8 @@ Bármely nézetből elérhető a jobb alsó sarokban található kamera gomb, am
 ## Fejlesztői követelmények
 
 ### Felhasználói esetdiagram
-![Felhasználói esetdiagram](https://drive.google.com/uc?export=view&id=1rArj4YHfH8y8IeUmYCffyegdKEC-5xTd)
+<a href="https://drive.google.com/uc?export=view&id=1rArj4YHfH8y8IeUmYCffyegdKEC-5xTd">
+<img src="https://drive.google.com/uc?export=view&id=1rArj4YHfH8y8IeUmYCffyegdKEC-5xTd" style="width: 650px; max-width: 100%; height: auto"/>
 
 ### Felhasználói történetek
 
@@ -355,6 +359,13 @@ A program az esetleges hibák kijavításán kívül nem igényel más karbantar
 Nem önállóan fut...
 
 
-### Kopmonenes diagram
-### Osztály diagram
+### Komponens diagram
+<a href="https://drive.google.com/uc?export=view&id=1iw8HCudw5NkKj0y9D3-OGyFd0HHHKyiy">
+<img src="https://drive.google.com/uc?export=view&id=1iw8HCudw5NkKj0y9D3-OGyFd0HHHKyiy" style="width: 650px; max-width: 100%; height: auto"/>
 
+### Osztály diagram
+<a href="https://drive.google.com/uc?export=view&id=1k6salri8XacWpVmE6rth_mF72HSLJc6j">
+<img src="https://drive.google.com/uc?export=view&id=1k6salri8XacWpVmE6rth_mF72HSLJc6j" style="width: 650px; max-width: 100%; height: auto"/>
+
+<a href="https://drive.google.com/uc?export=view&id=11SYss9fnh1Ovcx0Douxw8XS0fOK_HmCX">
+<img src="https://drive.google.com/uc?export=view&id=11SYss9fnh1Ovcx0Douxw8XS0fOK_HmCX" style="width: 650px; max-width: 100%; height: auto"/>
