@@ -51,7 +51,95 @@ A felület három fő oldalra bontható.
 ![Felhasználói esetdiagram](https://drive.google.com/uc?export=view&id=1rArj4YHfH8y8IeUmYCffyegdKEC-5xTd)
 
 ### Felhasználói történetek
-table
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="2">AS A</th>
+            <th>Felhasználó</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th colspan="2">I WANT TO</th>
+            <th>Elindítani az alkalmazást</th>
+        </tr>
+        <tr>
+            <th rowspan="3"></th>
+            <th>GIVEN</th>
+            <td>Az alkalmazás telepítve van.</td>
+        </tr>
+        <tr>
+            <th>WHEN</th>
+            <td>Rákoppint az alkalmazásra.</td>
+        </tr>
+        <tr>
+            <th>THEN</th>
+            <td>Az alkalmazás elindul.</td>
+        </tr>
+        <tr>
+            <th colspan="2">I WANT TO</th>
+            <th>Hozzáadni egy képet a telefon galériájából</th>
+        </tr>
+        <tr>
+            <th rowspan="3">1</th>
+            <th>GIVEN</th>
+            <td>Listanézetben van, és meg van adva a hozzáférés a telefon fájljaihoz.</td>
+        </tr>
+        <tr>
+            <th>WHEN</th>
+            <td>Hozzáadás gombra koppint.</td>
+        </tr>
+        <tr>
+            <th>THEN</th>
+            <td>Felugrik az telefon galériája.</td>
+        </tr>
+        <tr>
+            <th rowspan="3">2</th>
+            <th>GIVEN</th>
+            <td>A telefon galériájában van.</td>
+        </tr>
+        <tr>
+            <th>WHEN</th>
+            <td>Kiválasztja a tetszőleges képeket, majd a hozzáadás gombra koppint.</td>
+        </tr>
+        <tr>
+            <th>THEN</th>
+            <td>A kiválasztott képek hozzáadódnak a listához.</td>
+        </tr>
+        <tr>
+            <th colspan="2">I WANT TO</th>
+            <th>Készíteni egy új képet</th>
+        </tr>
+        <tr>
+            <th rowspan="3">1</th>
+            <th>GIVEN</th>
+            <td>Listanézetben van, és meg van adva a hozzáférés a telefon kamerájához.</td>
+        </tr>
+        <tr>
+            <th>WHEN</th>
+            <td>Kamera gombra koppint.</td>
+        </tr>
+        <tr>
+            <th>THEN</th>
+            <td>Felugrik az telefon kamerája.</td>
+        </tr>
+        <tr>
+            <th rowspan="3">2</th>
+            <th>GIVEN</th>
+            <td>A telefon kamera alkalmazásában van.</td>
+        </tr>
+        <tr>
+            <th>WHEN</th>
+            <td>Elkészíti a képet.</td>
+        </tr>
+        <tr>
+            <th>THEN</th>
+            <td>Az elkészített kép hozzáadódik a listához.</td>
+        </tr>
+</table>
+
+
 ### Implementációs terv
 ##### Hatékonyság
 Megfelelő hálózat biztosítása mellett az alkalmazás gyors válaszidővel rendelkezik, nincs nagy rendszerigénye.
