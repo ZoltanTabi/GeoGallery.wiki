@@ -38,10 +38,7 @@ A felület három fő oldalra bontható.
 ![Galéria](https://drive.google.com/uc?export=view&id=1go6ff4wTJfQO0ntdgHIzjmU0BltZ4vHJ)
 
 #### Térkép
-[[Images/Map.png]]
-
-
-
+[[https://github.com/ZoltanTabi/GeoGallery/tree/master/Images/Map.png]]
 
 #### Kamera
 ![Térkép](https://drive.google.com/uc?export=view&id=1ylZ6sGsGEXznz_D6jH_6ZIoowSzAodpr)
