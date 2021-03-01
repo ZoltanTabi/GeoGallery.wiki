@@ -11,7 +11,7 @@
 
 ## Az alkalmazás célja
 
-A cél egy olyan android alkalmazás készítése, amely segítségével lehetőségünk van képeink böngészésére, mind listában, mind a térképen elhelyezett pozíciójukban.\
+A cél egy olyan android alkalmazás készítése, amely segítségével lehetőségünk van képeink böngészésére, mind listában, mind a térképen elhelyezett pozíciójukban.
 * A programban szükség van egy lista nézetre, valamint egy térkép nézetre a képek kényelmes és a pozíció alapú böngészéséhez, kiválasztásához.
 * A lista nézetben ikonok segítségével alapértelmezetten meg kell jelennie minden olyan képnek amely a telefon tárhelyéről hozzá lett adva, vagy az alkalmazásól lett fényképezve.
 * A térkép nézetben alapértelmezetten meg kell jelennie minden olyan képnek, amely az alapértelmezett lista nézetben szerepel, a kép információiból kinyert helyzet szerinti pozicióban.
@@ -38,13 +38,19 @@ A felület három fő oldalra bontható.
 <a href="https://drive.google.com/uc?export=view&id=1go6ff4wTJfQO0ntdgHIzjmU0BltZ4vHJ">
 <img src="https://drive.google.com/uc?export=view&id=1go6ff4wTJfQO0ntdgHIzjmU0BltZ4vHJ" style="width: 650px; max-width: 100%; height: auto"/>
 
+A galériában van lehetősgünk a képek között böngészni, ezekre különböző szűrési feltételeket alklmazni. A képeket megnyithatjuk, ahol törölhetjük az alkalmazásból, szerkeszthetjük a címkéit, valamint megtekinthetjük az információkat a képről. Ezenkívül lehetőségünk van új címke létrehozására is.
+
 #### Térkép
 <a href="https://drive.google.com/uc?export=view&id=1fZ2smUuOdGEwm6-WVaKuZIMSUMAX8LfY">
 <img src="https://drive.google.com/uc?export=view&id=1fZ2smUuOdGEwm6-WVaKuZIMSUMAX8LfY" style="width: 650px; max-width: 100%; height: auto"/>
 
+A térképen láthatjuk a képeket pozíciójuk szerint.
+
 #### Kamera
 <a href="https://drive.google.com/uc?export=view&id=1ylZ6sGsGEXznz_D6jH_6ZIoowSzAodpr">
 <img src="https://drive.google.com/uc?export=view&id=1ylZ6sGsGEXznz_D6jH_6ZIoowSzAodpr" style="width: 650px; max-width: 100%; height: auto"/>
+
+A kamera oldalon lehetőségünk van új fénykép készítésére.
 
 ### Alkalmazás használata
 
@@ -350,13 +356,17 @@ Az alkalmazás minden, a rendszerkövetelményeknek megfelelő Android eszközö
 A program használata intuitív, nincs szükség hozzá informatikai vagy egyéb szaktudást adó képzettségre.
 
 ##### Fejlesztés
-React Native környezetben, Typescript nyelven....
+Fejlesztés során a következő eszközöket, libeket, apikat használjuk:
+* React Native keretrendszer (verzió: 0.63)
+* Typescript programozási nyelv (verzió: 3.8.4)
+* [react-native - AsyncStorage](https://reactnative.dev/docs/asyncstorage)
+* [react-native - ImageStore](https://reactnative.dev/docs/imagestore)
+* [react-native-maps](https://github.com/react-native-maps/react-native-maps)
+* [Google maps api](https://developers.google.com/maps/documentation/javascript)
+
 
 ##### Karbantartás
 A program az esetleges hibák kijavításán kívül nem igényel más karbantartást.
-
-##### Környezet
-Nem önállóan fut...
 
 
 ### Komponens diagram
