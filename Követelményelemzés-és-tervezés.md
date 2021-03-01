@@ -45,6 +45,15 @@ A felület három fő oldalra bontható.
 
 ### Alkalmazás használata
 
+Az alkalmazás elindításakor alapértelmezetten a lista nézet fog megjelenni.\
+A listanézetben minden olyan kép megtalálható, amelyek hozzá lettek adva az alkalmazáshoz. Alapértelmezetten nem szerepel semmilyen kép a listában, a hozzáadáshoz engedélyeznünk kell a galériához való hozzáférést.\
+Képeket hozzáadni a bal alsó sarokban található "+" gombra koppintással lehet. Ekkor megjelenik a telefon galériája, és ki tudjuk választani a tetszőleges képeket. A kiválasztás megerősítése után a képek megjelennek a listában.\
+A képernyő felső sávjában található a kereső mező. Erre koppintva tudunk különböző szűréseket megadni. Lehetőség van kategóriák, címkék vagy dátum szerint szűrni. A címkék kiválasztása mellett újak létrehozására is lehetőség van.\
+A térkép nézetre az alsó menüsor középső gombjára kattintva léphetünk át. Ekkor megjelenik a térkép, és rajta minden kép ami a lista nézeten szerepelt a listában. Ha történt szűrés, akkor a térképen a szűrési feltételeknek megfelelő képek jelennek meg. \
+A képek pozícióját az információkból kinyert helyadatok segítségével helyeződnek el a térképen. A térkép pozíciói kaszterezve vannak attól függetlenül, hogy mennyire van a térkép kicsinyítve/nagyítva. Ha egyes képek nagyon közel vannak egymáshoz, akkor a darabszámuknak megfelelő jelzéssel jelennek meg a térképen. Ha egy képhez nincsen közel másik, akkor pontos helyzetének megfelelően jelenik meg, egy megfelelő thumbnail-lel.\
+A térképnézetben is lehetőség van listaszűrést létrehozni úgy, hogy pozíció szerint választjuk ki a képeket. Ezt lehet egyszerűen koppintással egy olyan helyzetjelölőre, amely nem egy darab képre hivatkozik. A bal felső sarokban lévő kijelölés gombra kattintva kiválaszthatunk továbbá két különböző (kör és téglalap) kijelölés módszert. Ebben az esetben a kijelölt területen belül elhelyezkedő képeket választjuk ki. A kiválasztott képek ezután minden esetben megjelennek a listanézetben egy "térképen kiválasztott" címkével ellátva.\
+Bármely nézetből elérhető a jobb alsó sarokban található kamera gomb, amellye új képet készíthetünk az alkalmazásban. Ennek használatához szükség van a kamera valamint a helyzetmeghatározáshoz szükséges engedély megadására. A gombra koppintás után a telefon alapértelmezett kamera alkalmazásával készíthetünk képet, amit ezután hozzáadódik az alkalmazáshoz rendelt képekhez.
+
 ## Fejlesztői követelmények
 
 ### Felhasználói esetdiagram
