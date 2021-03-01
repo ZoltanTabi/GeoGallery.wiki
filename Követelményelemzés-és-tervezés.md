@@ -15,7 +15,7 @@ A cél egy olyan android alkalmazás készítése, amely segítségével lehető
 * A programban szükség van egy lista nézetre, valamint egy térkép nézetre a képek kényelmes és a pozíció alapú böngészéséhez, kiválasztásához.
 * A lista nézetben ikonok segítségével alapértelmezetten meg kell jelennie minden olyan képnek amely a telefon tárhelyéről hozzá lett adva, vagy az alkalmazásól lett fényképezve.
 * A térkép nézetben alapértelmezetten meg kell jelennie minden olyan képnek, amely az alapértelmezett lista nézetben szerepel, a kép információiból kinyert helyzet szerinti pozicióban.
-* A lista nézetben legyen lehetőség a képek kategória, valamint címke szerinti szűrésére.
+* A lista nézetben legyen lehetőség a képek kategória, dátum, valamint címke szerinti szűrésére.
 * Legyen lehetőség a térképen kiválasztani képekek koppintással, kör valamint téglalap szerinti kijelöléssel. Ezek a lista nézetben egy kitűntetett címkével, szűrt listaként jelenjenek meg ezután a lista nézetben.
 * Egy képet legyen lehetőség megnyitni, megnyitás után törölni az alkalmazás tárhelyéről, címkét hozzárendelni vagy eltávolítani.
 * A térkép nézetben húzás segítségével legyen lehetőség a zoomolásra, és a térkép méreteitől függően az egymáshoz közel álló képek kerüljenek egy pozíciót jelölő pin alá. Ebben az esetben meg kell jeleníteni az egy pozíció alá eső képek számát a pin-en.
@@ -139,7 +139,7 @@ A felület három fő oldalra bontható.
         </tr>
         <tr>
             <th colspan="2">I WANT TO</th>
-            <th>Szűrni a listázott képeket kategória/címke/helyszín szerint.</th>
+            <th>Szűrni a listázott képeket kategória/címke/dátum/helyszín szerint.</th>
         </tr>
         <tr>
             <th rowspan="3">1</th>
