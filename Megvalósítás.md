@@ -45,3 +45,22 @@ const route = useRoute<RouteProp<{ params: { message: string } }, 'params'>>();
 
 const message = route.params?.message;
 ```
+
+# Functional Component with type checking props
+
+```ts
+import { FC, ReactElement } from 'react';
+
+const COMPONENTNAME: FC<INTERFACE> = ( props: INTERFACE): ReactElement => { return() }
+```
+
+# useState with type checking
+
+```ts
+import { useState } from 'react';
+
+const [stateName, stateChangeFunctionName] = useState<INTERFACE>(INTERFACE implemented);
+
+stateChangeFunctionName(INTERFACE implemented);
+```
+
