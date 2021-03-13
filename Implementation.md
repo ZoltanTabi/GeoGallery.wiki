@@ -40,7 +40,8 @@ navigation.navigate('CameraScreen', {
 Use if you give a params.
 
 ```ts
-import { useRoute} from '@react-navigation/native';
+import { useRoute, RouteProp } from '@react-navigation/native';
+
 const route = useRoute<RouteProp<{ params: { message: string } }, 'params'>>();
 
 const message = route.params?.message;
