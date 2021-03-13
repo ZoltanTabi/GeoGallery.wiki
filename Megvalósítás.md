@@ -9,7 +9,7 @@ const labelState = useSelector((state: RootState) => state.labelState);
 ```
 
 # useDispatch
-Use for async action call\
+Use for async action call
 
 ```ts
 import { useDispatch } from 'react-redux';
