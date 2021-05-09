@@ -26,10 +26,90 @@
 * showDelete(), hideDelete() - a törlés jóváhagyás ablakhoz tartozó állapot értékét változtatják
 * showLabel(), hideLabel() - a címkék ablakhoz tartozó állapot értékét változtatják
 * onDelete() - törli az adott képet a store-ból és visszalép az előző oldalra
+
 ## GalleryScreen
+### Konstansok
+* dispatch - aszinkron függvényhívásokhoz szükséges konstans
+* filteredPhotoState - tartalmazza a szűrési feltételek alapján leszűkített képek listáját
+### Állapotok
+* photoState - referencia a store-ban tárolt képekre
+* labelState - referencia a store-ban tárolt címkékre
+* filterState - referencia a store-ban tárolt szűrési feltételekre
+* tempFilterState - állapot, amelyben tároljuk a szűrési feltételeken végzett módosításokat a jóváhagyás előtt
+* citiesCheckedState - bepipált városok állapota
+* state - az odalon lévő FAB gomb nyitott-zárt állapota
+* visibleFilter - szűrési feltételeket módosító felugró ablak látható-nem látható állapota
+* visibleSort - rendezés felugró ablakának látható-nem látható állapota
+* visibleFrom - kezdeti dátum módosításának felugró ablakának látható-nem látható állapota
+* visibleTo - vég dátum módosításának felugró ablakának látható-nem látható állapota
+* visibleCheck - városok kiválasztásának felugró ablakának látható-nem látható állapota
+* sortingValue - rendezés értékének állapota
+* sortingOrder - rendezés sorrendjének állapota
+* fromDate - dátumkiválasztó állapota
+* toDate - dátumkiválasztó állapota
+### Funkciók
+* copyFilterState(filterState) - lemásolja a paraméterben kapott filterState-et
+* checkChanged(cityName, countryName) - checkBox-ok tartozó állapot megváltoztatására használt függvény
+* showFilter(), hideFilter() - a szűrés ablakhoz tartozó állapot értékét változtatják
+* showSort(), hideSort() - a rendezés ablakhoz tartozó állapot értékét változtatják
+* showFrom(), hideFrom() - a kezdeti dátum ablakhoz tartozó állapot értékét változtatják
+* showTo(), hideTo() - a vég dátum ablakhoz tartozó állapot értékét változtatják
+* showCheck(), hideCheck() - a városok ablakhoz tartozó állapot értékét változtatják
+* onLocationPress() - a városok kiválasztása után frissíti a tempFilterState állapotot
+* onLabelPress() - a címkék módosítása esetén frissíti a tempFilterState állapotot
+* onFromDatePress() - a kezdeti dátum kiválasztása után frissíti a tempFilterState állapotot
+* onToDatePress() - a vég dátum kiválasztása után frissíti a tempFilterState állapotot
+* onMapSelectionPress() - törli a térképről érkező szűrési feltételeket
+* onConfirmPress() - frissíti a store-ban tárolt adatokat a tempFilterState állapotban lévőkkel, majd bezárja az ablakot
+* onDeletePress() - kitörli a tempFilterState állapotban tárolt adatokat
+* onCancelPress() - visszaállítja a tempFilterState állapotot a store-ban megegyezőre, és bezárja az ablakot
+* addPhotoByCamera() - új kép hozzáadása a galériába a kamera segítségével
+* addPhotoByGallery() - új kép hozzáadása a galériába a hardver galériájából
+
 ## ImageList
+### Konstansok
+* navigation - navigációhoz szükséges konstans
+* imageSize - adott kép méretét tartalmazó konstans
+### Funkciók
+* onFullImage(propPhoto) - átnavigál a kinagyított képet tartalmazó oldalra
+* ImageListByLocation - hely szerinti listázást ad vissza a képeken
+* ImageListByDate - dátum szerinti listázást ad vissza a képeken
+* ImageList - listázást ad vissza a képeken
+
 ## LabelEditingScreen
+### Konstansok
+* dispatch - aszinkron függvényhívásokhoz szükséges konstans
+* navigation - navigációhoz szükséges konstans
+* route - adott oldalhoz tartozó paraméterekt tartalmazó konstans
+* windowHeight - adott hardver képernyőjének magassága
+* id - paraméterként megkapott címke azonosító
+* initLabel - a paraméterben megkapott azonosító szerinti címke, azonosító hiányában új alapértelmezett címke
+### Állapotok
+* labelObject - oldalon módosítandó címke állapota
+* visibleDelete - törlés jóváhagyásának felugró ablakának látható-nem látható állapota
+* visibleCancel - mégse jóváhagyásának felugró ablakának látható-nem látható állapota
+### Funkciók
+* onTextChange() - címke szövegének változása esetén frissíti az adott címkét
+* onColorChange() - címke színének változása esetén frissíti az adott címkét
+* onConfirming() - attól függően hogy már létezett-e az adott címke a store-ban, vagy frissíti vagy létrehozza azt, majd visszanavigál az előző oldalra
+* onCanceling() - változtatás nélkül visszanavigál az előző oldalra
+* onDeleting() - törli az adott címkét a store-ból, majd visszanavigál az előző oldalra
+* showDelete(), hideDelete() - törlés ablakhoz tartozó állapotot változtatják
+* showCancel(), hideCancel() - mégse ablakhoz tartozó állapotot változtatják
+* handleBackButtonClick() - visszagomb esetén visszanavigál az előző oldalra
+
 ## MapScreen
+### Konstansok
+* dispatch - aszinkron függvényhívásokhoz szükséges konstans
+* navigation - navigációhoz szükséges konstans
+* photos - szűrt képeket tartalmazó lista
+* mapStyles - térkép típusokat tartalamzó lista
+* clusterStyles - klaszter típusokat tartalmazó lista
+### Állapotok
+* photoState - referencia a store-ban tárolt képekre
+* searchTermState- referencia a store-ban tárolt szűrési feltételekre
+### Funkciók
+
 # Enums
 ## clusterType
 ## drawingMode
