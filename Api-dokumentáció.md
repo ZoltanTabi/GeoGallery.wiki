@@ -145,17 +145,38 @@ labels, photos
 # Helpers
 ## drawing
 ### Funkciók
-* distanceByLatLng(latLng1, latLng2) - 
-* getDistance(lat1, lon1, lat2, lon2) -
+* distanceByLatLng(latLng1, latLng2) - visszaadja a két paraméterben megkapott pont közötti távolságot
+* getDistance(lat1, lon1, lat2, lon2) - visszaadja a paraméterben megkapott pontok közötti távolságot
 ## exifDataReader
+### Funkciók
+* getLatLongFromExif(exif) - kinyeri az exif adatból a hosszúsági és szélességi adatokat
+* getDateTimeFromExif(exif) - kinyeri az exif adatból a dátum adatot
 ## functions
+### Funkciók
+* findIndexById(array, id) - azonosító alapján visszaadja az elem indexét a tömbben
+* getNewId() - létrehoz egy új azonosítót
+* devConsoleLog(log) - fejlesztői módban konzolra írja a paraméterül kapott változót
+* onlyUnique(value, index, self) - eltávolítja a duplikátumokat
+* groupBy(xs, key) - a tömb elemeit csoportosítja a kapott kulcs alapján
+* imageToPhoto(image, type, latLng) - a behúzott képet alakítja át megfelelő formátumra, kinyerve belőle a lokációs, és dátum adatokat
 ## searchFilter
-
+### Funkciók
+* galleryFilter(photoState, searchTermState) - leszűri a fotókat a galéria számára, az adott szűrési feltételek szerint
+* mapFilter(photoState, searchTermState) -leszűri a fotókat a térkép számára, az adott szűrési feltételek szerint
+* getCountriesAndCities(photoState) - visszaadja a városokat a megfelelő országgal együtt
+* getCountriesAndCitiesWithPhotosAscending(photoState) - országok és városok szerint rendezve növekvően visszaadja a képeket
+* getCountriesAndCitiesWithPhotosDescending(photoState) - országok és városok szerint rendezve csökkenően visszaadja a képeket
+* getOrderByDateTimeAscending(photoState) - dátum szerint rendezve növekvően visszaadja a képeket
+* getOrderByDateTimeDescending(photoState) - dátum szerint rendezve csökkenően visszaadja a képeket
 
 # Interfaces
-## label
-## photo
-## searchTerm
+### label
+id: string, text: string, color: string, photos: string[]
+### photo
+id: string, imageUri: string, type: ImageType, labels: string[], width: number, height: number, longitude?: number, latitude?: number, createDate?: Date, address?: string, country?: string, city?: string
+### searchTerm
+countries: string[], cities: string[], dateTo?: Date, dateFrom?: Date, labels: string[], circle?: MapCircleProps, polygon?: LatLng[], photoIdsByClusterFilter?: string[]
+
 # Storage
 ## asyncStorage
 ## index
