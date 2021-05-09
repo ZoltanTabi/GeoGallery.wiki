@@ -105,22 +105,53 @@
 * photos - szűrt képeket tartalmazó lista
 * mapStyles - térkép típusokat tartalamzó lista
 * clusterStyles - klaszter típusokat tartalmazó lista
+* weightedLatLngs -
 ### Állapotok
 * photoState - referencia a store-ban tárolt képekre
 * searchTermState- referencia a store-ban tárolt szűrési feltételekre
+* style - térkép stílust tartalmazó állapot
+* clusterType - klaszter stílust tartalmazó állapot
+* region - aktuális régió
+* fabProps - FAB gombokhoz tartozó tulajdonságok
+* drawingMode - rajzolási módot tartalmazó állapot
+* circle - megjelenített kör
+* rectangle - megjelenített négyszög
+* visibleMapOption - térkép stílus választó felugró ablakának látható-nem látható állapota
 ### Funkciók
+* showMapOption(), hideMapOption() - térkép stílus ablakhoz tartozó állapotot változtatják
+* onMapReady() - engedélyezteti a lokáció hozzáférést
+* onRegionChangeComplete(newRegion) - beállítja az új régiót
+* onMarkerPress(markerId) - átnavigál a FullImageScreen-re
+* onClusterPress(_cluster, markers) - átnavigál a GalleryScreen-re és leszűri a képeket
+* onPanDrag(event) - rajzoláskor módosítja a kör/négyszög alakzatot
+* onMapTouchEnd() - átnavigál a GalleryScreen-re, és módosítja a szűrési feltételeket
+* onCircleDrawing)() - beállítja a rajzolás módját
+* onRectangleDrawing() - beállítja a rajzolás módját
+* onFabStateChange(stateOpen) - megnyitja a rajzolási funkciókat
+* onFabPress() - eltűnteti a rajzolt kört/négyzetet, és módosítja a szűrési feltételeket
 
 # Enums
-## clusterType
-## drawingMode
-## mapStyle
-## screen
-## stateEnum
+### clusterType
+cluster, heatmap
+### drawingMode
+None, Circle, Rectangle
+### mapStyle
+standard, hybrid, terrain, night
+### screen
+GalleryScreen, MapScreen, GeoGallery, EditingLabel, FullImage
+### stateEnum
+labels, photos
+
 # Helpers
 ## drawing
+### Funkciók
+* distanceByLatLng(latLng1, latLng2) - 
+* getDistance(lat1, lon1, lat2, lon2) -
 ## exifDataReader
 ## functions
 ## searchFilter
+
+
 # Interfaces
 ## label
 ## photo
