@@ -177,17 +177,29 @@ id: string, imageUri: string, type: ImageType, labels: string[], width: number, 
 ### searchTerm
 countries: string[], cities: string[], dateTo?: Date, dateFrom?: Date, labels: string[], circle?: MapCircleProps, polygon?: LatLng[], photoIdsByClusterFilter?: string[]
 
-# Storage
-## asyncStorage
-## index
-## store
 # Storage - actions
 ## comonAction
+### Funkciók
+* initState() - konstruktor
+* commonDeletePhoto(photo) - kitörli a képet, valamint a címkékre való hivatkozásait
+* commonDeleteLabel(labelId) - kitörli a címkét, valamint a képekre való hivatkozásait
+* commonAddLabelToPhoto(photoId, labelId) - hozzáadja a képhez az adott címkét
+* commonRemoveLabelFromPhoto(photoId, labelId) - eltávolítja a képtől az adott címkét
+
 ## labelAction
+### Funkciók
+* createLabel(newLabel) - létrehoz egy címkét
+* updateLabel(label) - módosít egy címkét
+
 ## photoAction
+### Funkciók
+* addPhoto(photoForAdd) - létrehoz egy fotót, és eltárolja a hardver fájlrendszerében
+* addMultiplePhoto(photoForAdds) - létrehoz több fotót, és eltárolja őket a hardver fájlrendszerében
+
 ## searchTermAction
-# Storage - reducers
-## labelReducer
-## photoReducer
-## searchTermReducer
+### Funkciók
+* updateSearchTerm(searchTerm) - módosítja a szűrési feltételeket
+
 # App
+### Konstansok
+* dispatch - aszinkron függvényhívásokhoz szükséges konstans
